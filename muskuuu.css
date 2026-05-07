@@ -1,0 +1,268 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:black;
+    overflow:hidden;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+/* START PAGE */
+
+.start-screen{
+    text-align:center;
+}
+
+.start-btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:50px;
+    background:#ff005d;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    box-shadow:0 0 20px #ff005d;
+}
+
+/* MAIN PAGE */
+
+.main-page{
+    display:none;
+    flex-direction:column;
+    align-items:center;
+}
+
+/* NEXT PAGE */
+
+.next-page{
+    display:none;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    width:100%;
+    height:100vh;
+    padding:20px;
+}
+
+/* ROSE */
+
+.rose{
+    position:relative;
+    width:220px;
+    height:300px;
+}
+
+/* STEM */
+
+.stem{
+    position:absolute;
+    width:8px;
+    height:0;
+    background:#00ff66;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    border-radius:30px;
+    animation:growStem 3s ease forwards;
+}
+
+@keyframes growStem{
+    to{
+        height:170px;
+    }
+}
+
+/* LEAVES */
+
+.leaf{
+    position:absolute;
+    width:50px;
+    height:25px;
+    background:#00ff66;
+    border-radius:50px 0;
+    opacity:0;
+}
+
+.leaf1{
+    left:50px;
+    bottom:90px;
+    transform:rotate(-35deg) scale(0);
+    animation:leaf1Show 1s 2.5s forwards;
+}
+
+.leaf2{
+    right:50px;
+    bottom:115px;
+    transform:rotate(145deg) scale(0);
+    animation:leaf2Show 1s 3s forwards;
+}
+
+@keyframes leaf1Show{
+    to{
+        opacity:1;
+        transform:rotate(-35deg) scale(1);
+    }
+}
+
+@keyframes leaf2Show{
+    to{
+        opacity:1;
+        transform:rotate(145deg) scale(1);
+    }
+}
+
+/* PETALS */
+
+.petal{
+    position:absolute;
+    border-radius:50%;
+    opacity:0;
+}
+
+.p1{
+    width:70px;
+    height:90px;
+    background:#ff2d75;
+    top:0;
+    left:75px;
+    transform:scale(0);
+    animation:open1 1s 3.5s forwards;
+}
+
+.p2{
+    width:70px;
+    height:90px;
+    background:#ff005d;
+    top:30px;
+    left:35px;
+    transform:rotate(-35deg) scale(0);
+    animation:open2 1s 4.2s forwards;
+}
+
+.p3{
+    width:70px;
+    height:90px;
+    background:#ff4d88;
+    top:30px;
+    right:35px;
+    transform:rotate(35deg) scale(0);
+    animation:open3 1s 4.9s forwards;
+}
+
+.p4{
+    width:65px;
+    height:65px;
+    background:#cc0044;
+    bottom:120px;
+    left:78px;
+    transform:scale(0);
+    animation:open4 1s 5.6s forwards;
+}
+
+.p5{
+    width:55px;
+    height:75px;
+    background:#ff6699;
+    top:50px;
+    left:60px;
+    transform:rotate(-15deg) scale(0);
+    animation:open5 1s 6.2s forwards;
+}
+
+.p6{
+    width:55px;
+    height:75px;
+    background:#ff80aa;
+    top:50px;
+    right:60px;
+    transform:rotate(15deg) scale(0);
+    animation:open6 1s 6.8s forwards;
+}
+
+/* ANIMATION */
+
+@keyframes open1{
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes open2{
+    to{
+        opacity:1;
+        transform:rotate(-35deg) scale(1);
+    }
+}
+
+@keyframes open3{
+    to{
+        opacity:1;
+        transform:rotate(35deg) scale(1);
+    }
+}
+
+@keyframes open4{
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes open5{
+    to{
+        opacity:1;
+        transform:rotate(-15deg) scale(1);
+    }
+}
+
+@keyframes open6{
+    to{
+        opacity:1;
+        transform:rotate(15deg) scale(1);
+    }
+}
+
+/* TEXT */
+
+.message{
+    margin-top:15px;
+    text-align:center;
+}
+
+#typing{
+    color:white;
+    font-size:20px;
+    line-height:38px;
+    white-space:pre-line;
+    text-shadow:0 0 10px #ff005d;
+}
+
+/* CLICK */
+
+.click-btn{
+    display:none;
+    margin-top:20px;
+    font-size:24px;
+    color:#ff4d88;
+    cursor:pointer;
+    text-shadow:0 0 10px #ff005d;
+}
+
+/* NEXT PAGE TEXT */
+
+#muskaanText{
+    color:white;
+    font-size:24px;
+    line-height:45px;
+    white-space:pre-line;
+    text-shadow:0 0 12px #ff005d;
+}
